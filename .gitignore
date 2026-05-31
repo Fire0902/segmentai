@@ -1,0 +1,8 @@
+.claude
+.cache_chapters
+.venv
+frames
+__pycache__
+output
+output_chapters
+Season1

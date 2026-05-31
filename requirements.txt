@@ -1,0 +1,7 @@
+# torch + torchaudio doivent être installés depuis l'index PyTorch CUDA, ex. :
+#   pip install torch torchaudio numpy --index-url https://download.pytorch.org/whl/cu124
+# (cu124 = CUDA 12.4 ; adapter selon la carte. Sans GPU, l'index par défaut suffit.)
+torch
+torchaudio
+numpy
+panns-inference
