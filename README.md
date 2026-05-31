@@ -89,3 +89,5 @@ chapterizer/
   chapters.py            Matroska XML generation + mkvmerge mux
 .cache_chapters/         feature cache (.npy files, reused across runs)
 ```
+
+This project was vibe coded (I made it in a personal utility purpose)
